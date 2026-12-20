@@ -1,0 +1,49 @@
+<svg width="720" height="500" viewBox="0 0 720 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="build_style.py code card">
+  <rect width="720" height="500" rx="18" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="718" height="498" rx="17" stroke="#D0D7DE"/>
+  <path d="M18 0H702C711.941 0 720 8.05887 720 18V54H0V18C0 8.05887 8.05887 0 18 0Z" fill="#F6F8FA"/>
+  <path d="M0 54H720" stroke="#D0D7DE"/>
+  <path d="M0 462H720V482C720 491.941 711.941 500 702 500H18C8.05887 500 0 491.941 0 482V462Z" fill="#F6F8FA"/>
+  <path d="M0 462H720" stroke="#D0D7DE"/>
+  <line x1="56" y1="54" x2="56" y2="462" stroke="#E6EBF1" stroke-width="1"/>
+
+  <circle cx="28" cy="27" r="7" fill="#FF5F56"/>
+  <circle cx="50" cy="27" r="7" fill="#FFBD2E"/>
+  <circle cx="72" cy="27" r="7" fill="#27C93F"/>
+  <text x="360" y="33" fill="#24292F" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="16.5" text-anchor="middle">build_style.py</text>
+  <text x="692" y="32" fill="#57606A" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="12" text-anchor="end">main</text>
+
+  <g fill="#8C959F" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="15.5" text-anchor="end">
+    <text x="42" y="92">1</text>
+    <text x="42" y="124">2</text>
+    <text x="42" y="156">3</text>
+    <text x="42" y="188">4</text>
+    <text x="42" y="220">5</text>
+    <text x="42" y="252">6</text>
+    <text x="42" y="284">7</text>
+    <text x="42" y="316">8</text>
+    <text x="42" y="348">9</text>
+    <text x="42" y="380">10</text>
+    <text x="42" y="412">11</text>
+    <text x="42" y="444">12</text>
+  </g>
+
+  <g font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="18.5">
+    <text x="74" y="92"><tspan fill="#8250DF">def</tspan><tspan fill="#24292F"> </tspan><tspan fill="#953800">build_intelligent_system</tspan><tspan fill="#24292F">(signal, bounds):</tspan></text>
+    <text x="102" y="124"><tspan fill="#CF222E">if</tspan><tspan fill="#24292F"> signal.</tspan><tspan fill="#953800">is_noisy</tspan><tspan fill="#24292F">():</tspan></text>
+    <text x="130" y="156"><tspan fill="#0550AE">signal</tspan><tspan fill="#24292F"> = </tspan><tspan fill="#953800">denoise_and_model</tspan><tspan fill="#24292F">(signal)</tspan></text>
+    <text x="102" y="220"><tspan fill="#0550AE">policy</tspan><tspan fill="#24292F"> = </tspan><tspan fill="#953800">learn_under_bounds</tspan><tspan fill="#24292F">(signal, bounds)</tspan></text>
+    <text x="102" y="252"><tspan fill="#0550AE">risks</tspan><tspan fill="#24292F"> = </tspan><tspan fill="#953800">stress_test_modes</tspan><tspan fill="#24292F">(policy)</tspan></text>
+    <text x="102" y="316"><tspan fill="#CF222E">if</tspan><tspan fill="#24292F"> risks.</tspan><tspan fill="#953800">critical</tspan><tspan fill="#24292F">():</tspan></text>
+    <text x="130" y="348"><tspan fill="#0550AE">model</tspan><tspan fill="#24292F"> = </tspan><tspan fill="#953800">harden_for_reliability</tspan><tspan fill="#24292F">(policy)</tspan></text>
+    <text x="102" y="380"><tspan fill="#CF222E">else</tspan><tspan fill="#24292F">:</tspan></text>
+    <text x="130" y="412"><tspan fill="#0550AE">model</tspan><tspan fill="#24292F"> = </tspan><tspan fill="#953800">optimize_for_scale</tspan><tspan fill="#24292F">(policy)</tspan></text>
+    <text x="102" y="444"><tspan fill="#8250DF">return</tspan><tspan fill="#24292F"> </tspan><tspan fill="#953800">deploy_if_verified</tspan><tspan fill="#24292F">(model)</tspan></text>
+  </g>
+
+  <g font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="11.5" fill="#57606A">
+    <circle cx="24" cy="481" r="3.5" fill="#1A7F37"/>
+    <text x="35" y="485">Python 3.12 · Infonet Lab</text>
+    <text x="694" y="485" text-anchor="end">Ln 12, Col 37 · UTF-8</text>
+  </g>
+</svg>

@@ -1,0 +1,144 @@
+<svg width="480" height="500" viewBox="0 0 480 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated LEO satellite constellation and signal waveform card">
+  <defs>
+    <radialGradient id="earthGlowDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.34"/>
+      <stop offset="68%" stop-color="#1f6feb" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1f6feb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="earthBodyDark" x1="170" y1="138" x2="310" y2="278" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#264f78"/>
+      <stop offset="55%" stop-color="#152b44"/>
+      <stop offset="100%" stop-color="#0d1724"/>
+    </linearGradient>
+    <linearGradient id="waveGradDark" x1="34" y1="0" x2="446" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDAE" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#BF91F3" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="waveClipDark">
+      <rect x="34" y="340" width="412" height="74" rx="10"/>
+    </clipPath>
+    <clipPath id="sceneClipDark">
+      <rect x="12" y="58" width="456" height="276"/>
+    </clipPath>
+    <path id="orbitA" d="M 66 204 A 174 52 0 1 0 414 204 A 174 52 0 1 0 66 204"/>
+    <path id="orbitB" d="M 76 204 A 164 48 0 1 0 404 204 A 164 48 0 1 0 76 204"/>
+    <path id="orbitC" d="M 122 204 A 118 96 0 1 0 358 204 A 118 96 0 1 0 122 204"/>
+  </defs>
+
+  <rect width="480" height="500" rx="18" fill="#1E1E1E"/>
+  <rect x="1" y="1" width="478" height="498" rx="17" stroke="#2D2D30"/>
+  <path d="M18 0H462C471.941 0 480 8.05887 480 18V54H0V18C0 8.05887 8.05887 0 18 0Z" fill="#252526"/>
+  <path d="M0 54H480" stroke="#2D2D30"/>
+  <path d="M0 462H480V482C480 491.941 471.941 500 462 500H18C8.05887 500 0 491.941 0 482V462Z" fill="#252526"/>
+  <path d="M0 462H480" stroke="#2D2D30"/>
+
+  <circle cx="28" cy="27" r="7" fill="#FF5F56"/>
+  <circle cx="50" cy="27" r="7" fill="#FFBD2E"/>
+  <circle cx="72" cy="27" r="7" fill="#27C93F"/>
+  <text x="240" y="33" fill="#D4D4D4" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="16" text-anchor="middle">ntn_link.sim</text>
+  <circle cx="412" cy="27" r="3.5" fill="#38BDAE">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="421" y="31" fill="#38BDAE" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="11" font-weight="700">SIM</text>
+
+  <g clip-path="url(#sceneClipDark)">
+    <g fill="#8B949E">
+      <circle cx="54" cy="92" r="1.4" opacity="0.5"/>
+      <circle cx="118" cy="80" r="1.1" opacity="0.35"/>
+      <circle cx="386" cy="88" r="1.5" opacity="0.45"/>
+      <circle cx="428" cy="124" r="1.2" opacity="0.4"/>
+      <circle cx="62" cy="292" r="1.3" opacity="0.35"/>
+      <circle cx="416" cy="300" r="1.4" opacity="0.45"/>
+      <circle cx="338" cy="102" r="1" opacity="0.3"/>
+      <circle cx="90" cy="140" r="1.1" opacity="0.35"/>
+    </g>
+
+    <circle cx="240" cy="204" r="130" fill="url(#earthGlowDark)"/>
+
+    <!-- Centered rotated orbits -->
+    <g transform="rotate(8 240 204)">
+      <use href="#orbitC" stroke="#30363D" stroke-width="1" stroke-dasharray="3 6" fill="none"/>
+    </g>
+    <g transform="rotate(-18 240 204)">
+      <use href="#orbitA" stroke="#388BFD" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="5 5" fill="none"/>
+    </g>
+    <g transform="rotate(24 240 204)">
+      <use href="#orbitB" stroke="#38BDAE" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="4 6" fill="none"/>
+    </g>
+
+    <circle cx="240" cy="204" r="70" fill="url(#earthBodyDark)" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1.4"/>
+    <ellipse cx="240" cy="204" rx="70" ry="24" stroke="#58A6FF" stroke-opacity="0.2" stroke-width="1" fill="none"/>
+    <ellipse cx="240" cy="204" rx="32" ry="70" stroke="#58A6FF" stroke-opacity="0.18" stroke-width="1" fill="none"/>
+    <path d="M196 172C209 165 224 167 233 178C240 186 250 185 262 180C274 176 286 184 289 196" stroke="#38BDAE" stroke-opacity="0.42" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M204 228C216 220 228 224 239 232C250 239 266 233 278 222" stroke="#38BDAE" stroke-opacity="0.32" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+    <circle cx="258" cy="192" r="4" fill="#38BDAE"/>
+    <circle cx="258" cy="192" r="4" stroke="#38BDAE" stroke-width="1.5" fill="none">
+      <animate attributeName="r" values="4;18;4" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <path d="M138 148 L258 192 L352 138" stroke="#BF91F3" stroke-width="1.1" stroke-dasharray="4 4" fill="none">
+      <animate attributeName="stroke-dashoffset" values="16;0" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.28;0.78;0.28" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+
+    <text x="134" y="142" fill="#BF91F3" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="9.5" text-anchor="end" opacity="0.85">ISL-1</text>
+    <text x="270" y="208" fill="#38BDAE" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="9.5" opacity="0.9">GS</text>
+
+    <!-- Moving satellites matched to their rotated orbits -->
+    <g transform="rotate(-18 240 204)">
+      <g>
+        <circle r="9" fill="#58A6FF" fill-opacity="0.22"/>
+        <circle r="4.2" fill="#58A6FF"/>
+        <rect x="-9" y="-1.4" width="5" height="2.8" rx="0.8" fill="#70A5FD"/>
+        <rect x="4" y="-1.4" width="5" height="2.8" rx="0.8" fill="#70A5FD"/>
+        <animateMotion dur="11s" repeatCount="indefinite"><mpath href="#orbitA"/></animateMotion>
+      </g>
+    </g>
+    <g transform="rotate(24 240 204)">
+      <g>
+        <circle r="8" fill="#38BDAE" fill-opacity="0.22"/>
+        <circle r="3.8" fill="#38BDAE"/>
+        <rect x="-8" y="-1.3" width="4.5" height="2.6" rx="0.8" fill="#38BDAE"/>
+        <rect x="3.5" y="-1.3" width="4.5" height="2.6" rx="0.8" fill="#38BDAE"/>
+        <animateMotion dur="14s" begin="-4s" repeatCount="indefinite"><mpath href="#orbitB"/></animateMotion>
+      </g>
+    </g>
+    <g transform="rotate(8 240 204)">
+      <g>
+        <circle r="7.5" fill="#BF91F3" fill-opacity="0.22"/>
+        <circle r="3.5" fill="#BF91F3"/>
+        <animateMotion dur="16s" begin="-7s" repeatCount="indefinite"><mpath href="#orbitC"/></animateMotion>
+      </g>
+    </g>
+  </g>
+
+  <rect x="34" y="340" width="412" height="74" rx="10" fill="#161B22" stroke="#30363D"/>
+  <line x1="34" y1="377" x2="446" y2="377" stroke="#30363D" stroke-dasharray="3 4"/>
+  <text x="46" y="356" fill="#6E7681" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="9.5">RX · CARRIER</text>
+  <text x="434" y="356" fill="#38BDAE" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="9.5" text-anchor="end">SNR +14.2 dB</text>
+  <g clip-path="url(#waveClipDark)">
+    <path d="M-120 377 Q-90 349 -60 377 T0 377 T60 377 T120 377 T180 377 T240 377 T300 377 T360 377 T420 377 T480 377 T540 377 T600 377" stroke="url(#waveGradDark)" stroke-width="2.4" fill="none">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="120 0" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-120 377 Q-100 395 -80 377 T-40 377 T0 377 T40 377 T80 377 T120 377 T160 377 T200 377 T240 377 T280 377 T320 377 T360 377 T400 377 T440 377 T480 377 T520 377" stroke="#38BDAE" stroke-opacity="0.45" stroke-width="1.3" fill="none">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-80 0" dur="4.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <g font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="11.5" letter-spacing="0.4">
+    <text x="38" y="434" fill="#8B949E">ORBIT</text>
+    <text x="38" y="451" fill="#70A5FD" font-weight="700">LEO · 781 km</text>
+    <text x="240" y="434" fill="#8B949E" text-anchor="middle">POLICY</text>
+    <text x="240" y="451" fill="#BF91F3" font-weight="700" text-anchor="middle">DRL · UPF</text>
+    <text x="442" y="434" fill="#8B949E" text-anchor="end">LAB</text>
+    <text x="442" y="451" fill="#38BDAE" font-weight="700" text-anchor="end">INFONET · IITB</text>
+  </g>
+
+  <g font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="11.5" fill="#8B949E">
+    <text x="22" y="485">66 SAT · 6 PLANES</text>
+    <text x="458" y="485" text-anchor="end">6G / NTN</text>
+  </g>
+</svg>
