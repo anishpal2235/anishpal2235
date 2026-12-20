@@ -50,7 +50,7 @@
         style="animation: fade-in-up 0.5s ease-out both 0.30s"
       >Public Repos</text>
     </g>
-
+  
     <g transform="translate(247.5 0)">
       <text
         x="0"
@@ -61,7 +61,7 @@
         font-size="29"
         font-weight="700"
         style="animation: stat-pop 0.6s ease-out both 0.36s"
-      >46</text>
+      >48</text>
       <text
         x="0"
         y="119"
@@ -73,7 +73,7 @@
         style="animation: fade-in-up 0.5s ease-out both 0.46s"
       >2026 Contributions</text>
     </g>
-
+  
     <g transform="translate(412.5 0)">
       <text
         x="0"
@@ -84,7 +84,7 @@
         font-size="29"
         font-weight="700"
         style="animation: stat-pop 0.6s ease-out both 0.52s"
-      >10</text>
+      >11</text>
       <text
         x="0"
         y="119"
@@ -96,6 +96,7 @@
         style="animation: fade-in-up 0.5s ease-out both 0.62s"
       >Contributed To</text>
     </g>
+  
   <line x1="28" y1="138" x2="467" y2="138" stroke="#30363d" stroke-width="1"/>
   <clipPath id="lang-bar-clip"><rect x="28" y="152" width="439" height="6" rx="3"/></clipPath>
   <rect x="28" y="152" width="439" height="6" rx="3" fill="#21262d"/>
@@ -103,11 +104,11 @@
   
       <g transform="translate(82.9 176)">
         <circle cx="-37.4" cy="-3.5" r="3.5" fill="#58a6ff"/>
-        <text x="-29.9" y="0" fill="#8b949e" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">Python 80.1%</text>
+        <text x="-29.9" y="0" fill="#8b949e" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">Python 79.8%</text>
       </g>
       <g transform="translate(192.6 176)">
         <circle cx="-40.4" cy="-3.5" r="3.5" fill="#bf91f3"/>
-        <text x="-32.9" y="0" fill="#8b949e" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">Notebook 8.8%</text>
+        <text x="-32.9" y="0" fill="#8b949e" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">Notebook 8.7%</text>
       </g>
       <g transform="translate(302.4 176)">
         <circle cx="-28.5" cy="-3.5" r="3.5" fill="#38bdae"/>
