@@ -24,7 +24,7 @@
     </g>
     <g fill="#464646" text-anchor="middle" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12">
       <text x="82.5" y="146" style="animation:fadein .5s linear both .55s">Feb 22, 2021 - Present</text>
-      <text x="247.5" y="166" style="animation:fadein .5s linear both .65s">Dec 24</text>
+      <text x="247.5" y="166" style="animation:fadein .5s linear both .65s">Dec 25</text>
       <text x="412.5" y="146" style="animation:fadein .5s linear both .95s">Apr 17 - Apr 18, 2025</text>
     </g>
     <circle cx="247.5" cy="71" r="40" fill="none" stroke="#FB8C00" stroke-width="5" mask="url(#mask_out_ring_behind_fire)" style="animation:fadein .5s linear both .25s"/>
