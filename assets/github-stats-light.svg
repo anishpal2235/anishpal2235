@@ -61,7 +61,7 @@
         font-size="29"
         font-weight="700"
         style="animation: stat-pop 0.6s ease-out both 0.36s"
-      >49</text>
+      >0</text>
       <text
         x="0"
         y="119"
@@ -71,7 +71,7 @@
         font-size="12.5"
         font-weight="500"
         style="animation: fade-in-up 0.5s ease-out both 0.46s"
-      >2026 Contributions</text>
+      >2027 Contributions</text>
     </g>
   
     <g transform="translate(412.5 0)">
@@ -84,7 +84,7 @@
         font-size="29"
         font-weight="700"
         style="animation: stat-pop 0.6s ease-out both 0.52s"
-      >11</text>
+      >0</text>
       <text
         x="0"
         y="119"
